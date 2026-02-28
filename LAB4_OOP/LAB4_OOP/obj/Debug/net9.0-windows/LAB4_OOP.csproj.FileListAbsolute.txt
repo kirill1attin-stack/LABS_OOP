@@ -1,0 +1,17 @@
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\bin\Debug\net9.0-windows\LAB4_OOP.exe
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\bin\Debug\net9.0-windows\LAB4_OOP.deps.json
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\bin\Debug\net9.0-windows\LAB4_OOP.runtimeconfig.json
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\bin\Debug\net9.0-windows\LAB4_OOP.dll
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\bin\Debug\net9.0-windows\LAB4_OOP.pdb
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.Form1.resources
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.csproj.GenerateResource.cache
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.AssemblyInfoInputs.cache
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.AssemblyInfo.cs
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.csproj.CoreCompileInputs.cache
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.dll
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\refint\LAB4_OOP.dll
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.pdb
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.genruntimeconfig.cache
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\ref\LAB4_OOP.dll
+C:\Users\Mine_Crazy\source\repos\LAB4_OOP\LAB4_OOP\obj\Debug\net9.0-windows\LAB4_OOP.Properties.Resources.resources
